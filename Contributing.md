@@ -1,5 +1,5 @@
 # Rules:
-1. Import this formatting style to your IDE, and set it to default for any project related to _halotroop_.
+1. [Import this formatting preset](https://github.com/halotroop/Ginger3D/blob/liteCraft/Caroline's%20Java%20Formatting%20Preference.xml) to your IDE, and set it to default for any project related to _halotroop_.
 2. Always use symmetrical curly braces!
 	- If there is only one line of code between them, put them on the same line like this: `{ code(); }`
 	- If there are multiple lines between them put them on separate lines like this:
